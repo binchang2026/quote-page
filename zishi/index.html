@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>子時烘焙企業送禮提案</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Inter:wght@500;800&display=swap">
+<style>
+:root{color-scheme:dark;--night:#1d1038;--mid:#34205c;--honey:#ffc22e;--ink:#1d1038;--pale:#f4eeff;--soft:#cfc2ec}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--night);color:var(--pale);font:16px/1.6 Inter,"Noto Sans TC",sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}button,a{font:inherit}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+main{min-height:100dvh;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr)}
+.l{padding:clamp(18px,3.4vh,40px) clamp(18px,4vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.for{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--soft)}.for a{color:var(--honey);font-weight:700;white-space:nowrap}
+h1{font-weight:900;font-size:clamp(34px,4.5vw,66px);line-height:1.12;letter-spacing:-.01em}
+.lead{margin-top:12px;color:var(--soft);max-width:34em}
+.pick{display:flex;gap:10px}.pick button{flex:1;min-height:52px;border:2px solid #6b51a3;background:none;color:var(--pale);border-radius:12px;font-weight:700;cursor:pointer;padding:6px 10px;line-height:1.3}
+.pick button[aria-pressed=true]{background:var(--pale);color:var(--ink);border-color:var(--pale)}
+.q{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;margin-top:14px}
+.q button{width:52px;height:52px;border-radius:50%;border:0;background:var(--mid);color:#fff;font-size:26px;cursor:pointer}
+input[type=range]{width:100%;height:44px;accent-color:var(--honey)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.act button,.act a{min-height:50px;padding:11px 22px;border-radius:12px;font-weight:900;text-decoration:none;cursor:pointer;border:0}
+.act button{background:var(--honey);color:var(--ink)}.act a{border:2px solid #6b51a3;color:#fff}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:3px solid #6b51a3}
+nav a{color:var(--pale);text-decoration:none;padding:12px 8px 4px 0;position:relative;font-weight:700;font-size:15px;line-height:1.35}nav a::before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;border-radius:50%;background:var(--honey)}nav a:hover{color:var(--honey)}
+small{font-size:13px;color:var(--soft);line-height:1.5}
+</style>
+<main><section class="l">
+<div class="for"><span>給子時烘焙的提案</span><a href="proposal.html">看完整提案 →</a></div>
+<div><h1>企業訂禮盒，<br>自己算好再來訂</h1><p class="lead">窗口拉一下盒數，折扣和運費就算好了，還能複製一份給主管看。您不用每一筆都從頭回覆。</p></div>
+<div><div class="pick" id="pick"></div>
+<div class="q"><button id="m" aria-label="少一盒">−</button><input id="n" type="range" min="1" max="300" value="80" aria-label="盒數"><button id="a" aria-label="多一盒">+</button></div>
+<div class="act"><button id="copy">複製給主管看的報價</button><a href="proposal.html#p1-2">為什麼先做這個</a></div></div>
+<nav aria-label="提案內容"><a href="proposal.html#p1-1">我們看到的</a><a href="proposal.html#p2-1">先做好的兩樣</a><a href="proposal.html#p3-1">春節前排程</a><a href="proposal.html#p4-1">接下來</a></nav>
+<small>這是提案示意，不是子時烘焙的官方網頁，也不會送出訂單。單價取自官網（2026/12/15 查閱）；20 盒 95 折、3 盒免運沿用 2026 年檔期，春節正式優惠請以子時烘焙公告為準。</small>
+</section>
+<style>
+.r{background:var(--honey);color:var(--ink);padding:clamp(18px,3.4vh,40px) clamp(18px,3.5vw,56px);display:flex;flex-direction:column;gap:14px}
+.big{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:0 20px;font-weight:800}
+.big b{font-size:clamp(50px,7.4vw,112px);line-height:1;letter-spacing:-.04em}.big span{font-size:18px}
+#stack{flex:1 1 0;min-height:150px;display:grid;gap:4px;align-content:end;justify-content:start;overflow:hidden}
+#stack i{aspect-ratio:1;background:var(--night);border-radius:12%;display:grid;place-items:center;animation:in .25s both}
+#stack i::after{content:"";width:68%;aspect-ratio:1;border-radius:50%;background:repeating-linear-gradient(45deg,transparent 0 22%,#b8740a 22% 27%),repeating-linear-gradient(-45deg,transparent 0 22%,#b8740a 22% 27%),#ffd977}
+@keyframes in{from{transform:translateY(-14px);opacity:0}}
+.sum{border-top:3px solid var(--ink);padding-top:10px;display:grid;grid-template-columns:1fr auto;gap:2px 16px;font-weight:700}.sum span:nth-child(even){text-align:right}
+@media(min-width:801px) and (min-height:640px){main{height:100dvh}}
+@media(max-width:800px){main{grid-template-columns:1fr}.r{order:-1;padding-block:14px}#stack{flex:none;height:110px;min-height:0}h1{font-size:34px}.lead{display:none}.l{gap:14px}nav a{font-size:14px}}
+</style>
+<section class="r" aria-live="polite"><div class="big"><div><b id="qty"></b> <span>盒</span></div><div><span>NT$</span> <b id="tot"></b></div></div><div id="stack" aria-hidden="true"></div><div class="sum" id="sum"></div></section></main>
+<script src="data.js"></script><script>{
+let id='6';const n=$('#n');
+$('#pick').innerHTML=D.items.map(x=>`<button data-i="${x.id}">${x.name}<br>NT$${x.price}</button>`).join('');
+const draw=()=>{const k=+n.value,c=calc(id,k);$('#qty').textContent=k;$('#tot').textContent=fmt(c.total);
+ const s=$('#stack'),w=s.clientWidth,h=s.clientHeight||200;let z=Math.min(110,Math.floor(Math.sqrt(w*h/k)));while(z>7&&Math.floor((w+4)/(z+4))*Math.floor((h+4)/(z+4))<k)z--;
+ s.style.gridTemplateColumns=`repeat(${Math.max(1,Math.floor((w+4)/(z+4)))},${z}px)`;while(s.children.length>k)s.lastChild.remove();while(s.children.length<k)s.append(document.createElement('i'));
+ $('#sum').innerHTML=`<span>${c.p.name} × ${k}</span><span>NT$${fmt(c.sub)}</span><span>${k>=D.tier?'滿 20 盒 95 折':'再 '+(D.tier-k)+' 盒就有 95 折'}</span><span>${c.save?'−NT$'+fmt(c.save):'—'}</span><span>運費</span><span>${c.ship?'滿 3 盒免運':'另計'}</span>`;
+ document.querySelectorAll('#pick button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i===id));};
+$('#pick').onclick=e=>{const b=e.target.closest('button');if(b){id=b.dataset.i;draw()}};n.oninput=draw;$('#m').onclick=()=>{n.value--;draw()};$('#a').onclick=()=>{n.value++;draw()};
+$('#copy').onclick=async e=>{const k=+n.value,c=calc(id,k),t=`【企業禮盒報價摘要・示意】\n品項：${c.p.name}\n數量：${k} 盒\n小計：NT$${fmt(c.sub)}\n折扣：${c.save?'95 折，省 NT$'+fmt(c.save):'無'}\n運費：${c.ship?'免運':'另計'}\n總計：NT$${fmt(c.total)}\n（示意試算，正式報價以子時烘焙為準）`;try{await navigator.clipboard.writeText(t);e.target.textContent='已複製，可以貼上了'}catch{e.target.textContent='無法複製，請截圖'}setTimeout(()=>e.target.textContent='複製給主管看的報價',2200)};
+addEventListener('resize',draw);draw();
+}</script></body></html>
