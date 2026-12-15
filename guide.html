@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>四步驟做出報價網頁</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Inter:wght@500;800&display=swap"><link rel="stylesheet" href="style.css"></head><body>
+<style>
+body{min-height:100dvh;display:flex;flex-direction:column}.bar{background:var(--red);color:#fff;padding:14px clamp(16px,4vw,60px) 0}
+#n{display:grid;grid-template-columns:repeat(4,1fr);margin-top:10px}#n button{background:none;border:0;text-align:left;padding:10px 10px 14px;font-weight:700;border-top:4px solid #ffffff80;line-height:1.35;min-height:60px}#n button[aria-current]{background:#fff;color:var(--red);border-color:#fff}
+main{flex:1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(18px,4vw,60px);padding:clamp(20px,5vh,56px) clamp(16px,4vw,60px)}h1{font-weight:900;font-size:clamp(30px,3.8vw,56px);line-height:1.15}main p{margin-top:12px}
+.box{background:var(--mist);padding:clamp(16px,2.4vw,32px);white-space:pre-wrap;align-self:start;font-size:17px}.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.acts button{min-height:48px;border:2px solid var(--ink);border-radius:8px;background:#fff;padding:10px 18px;font-weight:900}
+footer{border-top:3px solid var(--ink);padding:14px clamp(16px,4vw,60px);display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+@media(max-width:800px){main{grid-template-columns:1fr}#n button{font-size:14px;padding:8px 6px}}
+</style>
+<div class="bar"><div class="top"><a href="index.html">← 首頁</a><span>免費 AI 就能做</span></div><nav id="n"></nav></div><main id="v"></main>
+<footer><span>想把提案、型錄也變成網址？電子書有完整做法、網頁模板和技能包。</span><a class="cta" href="https://payhip.com/b/1zuRf">看電子書（US$9.99）</a></footer>
+<script>{
+const $=s=>document.querySelector(s),S=[['準備報價單','找一份最常寄的報價單','從客戶最常回頭問的那一份開始。先把客戶姓名、電話和成本價拿掉，再交給 AI。','要留下的內容：\n・公司名稱\n・品項、單價、單位\n・折扣門檻\n・運費規則\n・報價有效期限'],
+['貼上指令','複製右邊這段，貼給 AI','ChatGPT、Gemini、Claude 的免費版都可以試。把報價單內容接在指令後面。','請把下面的報價單做成一個 HTML 網頁，單一檔案，手機也好讀。\n1. 客戶可以用＋和－調整每個品項的數量，總價自動更新。\n2. 照我寫的折扣門檻和運費規則計算。\n3. 加一顆「複製報價摘要」按鈕。\n4. 清楚標示報價有效期限，並註明「以本公司回覆確認為準」。\n5. 不要自己編造品項、價格或客戶評語。\n\n報價單內容：',1],
+['自己核對','上線前，一定要算三次','AI 可能算錯。用計算機核對過再給客戶看。','核對這三種數量：\n・只訂 1 個\n・剛好達到折扣門檻\n・比門檻少 1 個\n\n再用手機打開一次，確認字夠大、按鈕按得到。'],
+['變成網址','放上網，傳給客戶','檔案可以放到 GitHub Pages 這類免費空間。拿到網址後，貼進 LINE 或信件就好。','上網前確認：\n・放上去的內容任何人都看得到\n・特定客戶的專屬價格不要放公開網頁\n・價格有變動時，記得更新網頁']];
+const go=()=>{const i=Math.max(0,Math.min(3,(+location.hash.slice(2)||1)-1)),x=S[i];$('#n').innerHTML=S.map((y,j)=>`<button data-j="${j+1}" ${i===j?'aria-current="step"':''}>${j+1}. ${y[0]}</button>`).join('');$('#v').innerHTML=`<section><h1>${x[1]}</h1><p>${x[2]}</p><div class="acts">${x[4]?'<button id="cp">複製指令</button>':''}${i<3?`<button data-j="${i+2}">下一步：${S[i+1][0]}</button>`:''}</div></section><div class="box" id="bx">${x[3]}</div>`};
+document.onclick=async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.j)location.hash='p'+b.dataset.j;if(b.id==='cp'){try{await navigator.clipboard.writeText(S[1][3]);b.textContent='已複製'}catch{b.textContent='請手動選取複製'}}};
+addEventListener('hashchange',go);go();
+}</script></body></html>
