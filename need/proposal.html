@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NeedCoworking 提案內容</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Inter:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light;--night:#fafafa;--mid:#c98a4b;--honey:#161616;--ink:#fff;--pale:#161616;--soft:#4a4a4a}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--night);color:var(--pale);font:16px/1.6 Inter,"Noto Sans TC",sans-serif;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+h1,h2,p{margin:0}button,a{font:inherit;color:inherit}button{cursor:pointer;border:0}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #0057ff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{display:grid;grid-template-columns:1fr 2fr;background:#ece6dc}.goal{background:var(--honey);color:var(--ink);padding:12px clamp(14px,2vw,32px)}.goal a{font-weight:700;font-size:14px}.goal b{display:block;font-weight:900;font-size:clamp(17px,1.7vw,25px);line-height:1.25;margin-top:4px}
+#toc{display:grid;grid-template-columns:repeat(4,1fr);padding:12px clamp(10px,2vw,32px);position:relative;gap:8px}#toc::before{content:"";position:absolute;left:32px;right:32px;top:29px;height:3px;background:#161616}
+#moon{position:absolute;top:13px;left:0;width:34px;height:34px;border-radius:50%;background:linear-gradient(#161616 0 9px,#c98a4b 9px);border:3px solid #161616;border-radius:9px;transition:transform .5s;z-index:2}
+.c strong{display:block;padding-top:40px;font-size:15px}.c.on strong{color:var(--honey)}.c button{display:block;background:none;text-align:left;padding:4px 10px;min-height:32px;font-size:14px;color:var(--soft);border-radius:99px;margin-left:-10px;line-height:1.3}.c button[aria-current=page]{background:var(--honey);color:var(--ink);font-weight:700}
+main{flex:1;overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.a{padding:clamp(16px,3.4vh,44px) clamp(16px,4vw,64px);display:flex;flex-direction:column;gap:16px}h1{font-weight:900;font-size:clamp(27px,3vw,46px);line-height:1.15}.a>p{color:var(--soft);max-width:34em}
+.li{display:grid;gap:8px}.li button{border:0;background:#ece6dc;text-align:left;padding:12px 16px;border-radius:12px;font-weight:700;min-height:50px}.li button[aria-pressed=true]{background:var(--pale);color:var(--ink)}
+.b{background:var(--mid);padding:clamp(16px,3.4vh,44px) clamp(16px,4vw,64px);display:flex;flex-direction:column;justify-content:center;gap:14px}.b .n{font-weight:800;font-size:clamp(52px,7.6vw,118px);line-height:1;color:var(--honey);letter-spacing:-.04em}.b h2{font-weight:900;font-size:clamp(21px,2vw,31px);line-height:1.3}.b p{max-width:34em}.b a{align-self:start;background:var(--honey);color:var(--ink);font-weight:900;padding:11px 20px;border-radius:12px;text-decoration:none}
+.b video{align-self:center;height:min(62vh,600px);aspect-ratio:9/16;border-radius:22px;background:#161616}
+footer{display:flex;background:#ece6dc;font-size:14px;position:relative}details{flex:1}summary{padding:11px 16px;cursor:pointer;font-weight:700}details div{z-index:5;position:absolute;left:0;right:0;bottom:100%;background:var(--pale);color:var(--ink);padding:18px clamp(16px,4vw,64px);font-size:15px}
+@media(max-width:800px){body{height:auto;min-height:100dvh;overflow:auto;overflow-x:clip}header{grid-template-columns:1fr}#toc{padding:8px 8px 10px;gap:4px}#toc::before{top:25px}#moon{top:9px}.c strong{font-size:13px;line-height:1.3}.c button{font-size:13px;padding:6px 8px;margin-left:-4px;min-height:44px}main{grid-template-columns:1fr;overflow:visible}.b{order:0}.b video{height:440px}summary{padding:12px 8px;font-size:13px}}
+@media(max-width:800px){.goal{padding:8px 14px;display:flex;gap:12px;align-items:baseline}.goal a{white-space:nowrap}.goal b{font-size:15px;margin:0}#toc{padding:4px 8px}#toc::before{top:19px}#moon{top:6px;width:27px;height:27px}.c strong{padding-top:31px}.c button{min-height:32px;padding:3px 8px}.a{padding:12px 16px;gap:8px}h1{font-size:23px}.a>p{font-size:14px;line-height:1.5}.li{gap:6px}.li button{min-height:44px;padding:8px 14px}.b{padding:14px 16px;gap:8px}.b .n{font-size:44px}.b h2{font-size:19px}.b p{font-size:15px}.b video{height:212px}main{align-content:start;grid-template-rows:auto 1fr}}
+</style></head><body>
+<header><div class="goal"><a href="index.html">← 首頁</a><b>讓客人只要知道人數和天數，就問得出口</b></div><nav id="toc" aria-label="提案大綱"></nav></header>
+<main id="v"></main>
+<footer><details><summary>資料來源</summary><div>NeedCoworking 官網 needco-working.com 的首頁、服務項目、收費方案與聯絡頁，查閱日 2026/12/21。官網沒有公開價格，所以這份提案不寫金額。若有寫錯，請告訴我，我會立刻更正。</div></details><details><summary>常見問題</summary><div>會不會動到現在的官網？不會，這是獨立的一頁，官網放一個連結就好。<br>客人資料會被收走嗎？不會，這一頁只幫客人整理詢問內容，不收任何資料。<br>方案和文字可以改嗎？可以，我免費幫你們改好。</div></details><details><summary>聯絡</summary><div>Bin Chang<br>LINE 官方帳號 @693mrvku<br>如果不想再收到我的來信，回覆「不用了」，我就不會再寄。</div></details></footer>
+<script src="data.js"></script><script>{
+const S=[{t:'我們看到的',p:[{t:'已經很好',h:'空間的誠意，客人一看就懂',l:'官網上的故事和服務，比很多大品牌更有溫度。',i:[['全區獨立辦公室','100%','不是開放座位','想安靜做事的人，最在意的就是這一點。'],['24 小時進出','24h','全年無休','接案、跨時區工作的人特別需要。'],['老闆娘的故事','May','從一間辦公室開始','真誠的開場，比廣告詞更讓人想來看看。']]},
+{t:'客人會卡住',h:'三個方案都有，但客人不知道自己是哪一個',l:'下面三件事，都發生在他們傳 LINE 之前。',i:[['沒寫價格','0 個','三個方案都只寫「加好友洽詢」','客人得先猜自己該問哪個方案，很多人就停在這一步。'],['要自己判斷','A/B/C','方案用故事描述','故事很好看，但客人手上只有「幾個人、來幾天」。'],['圖片沒有說明','13/18','首頁 18 張圖，13 張沒有文字說明','Google 圖片搜尋找不到「台中 獨立辦公室」的照片。']]},
+{t:'搜尋與影片',h:'被搜到的機會，還有空間',l:'客人在 Google 和 YouTube 上先看到你們，才會加 LINE。',i:[['YouTube','0 支','我沒找到你們的頻道','一支 15 秒的空間短片，就能讓客人先「走進來看一下」。'],['圖片說明','13 張','補上像「台中北區 獨立辦公室 窗景」這樣的說明','圖片搜尋就有機會找到你們。'],['收費方案頁','3 句','每個方案加一句「適合幾個人、一個月來幾天」','客人和搜尋引擎都更容易看懂。']]}]},
+{t:'做好的兩樣',p:[{t:'選方案小工具',h:'這一頁已經可以操作',l:'方案名稱照官網，你們現在就能拉拉看。',i:[['從人數開始','3 選 1','拉人數和天數，就跳出 A、B 或 C','客人不用先讀完三段故事，也知道該問哪一個。',1],['加上需求','2 個','會議室、打算租半年以上','需求一勾，推薦的方案跟著變。',1],['一鍵變 LINE 詢問','1 鍵','人數、天數、開始日期都寫好','老闆娘收到就能直接回，不用來回問。',1]]},
+{t:'15 秒影片',h:'順便幫你們做好一支短影片',l:'直式，可以放 Reels、Shorts 或限時動態。點左邊跳到那一幕。',vid:1,i:[['開頭：該租哪一種？',0],['中間：拉人數和天數',2.6],['一鍵變成 LINE 詢問',8.2],['結尾：來看一下',11.6]]}]},
+{t:'怎麼做的',p:[{t:'AI 加上人工',h:'每一份都只為一家公司做',l:'這份提案由我和 AI 一起完成。',i:[['先讀懂你們','1 家','看完官網再動手','把服務、方案和聯絡方式整理在一起，再逐項核對。'],['簡報變網頁','0 檔','不用附件，打開網址就能用','客人可以自己操作，內容要改也不用重寄。'],['順便做影片','15 秒','用同一套畫面做成短片','不用拍攝，文字之後都能換。']]}]},
+{t:'接下來',p:[{t:'三個選擇',h:'看你們想走到哪一步',l:'這份提案是免費做給你們看的，用不用都沒關係。',i:[['先拿去用','免費','選方案的網頁送你們使用','告訴我想不想放價格、放多少，我改好後，網址就能直接傳給客人。'],['想再多做','另報價','更多影片、其他頁面、之後的修改','範圍和費用先講清楚，你們同意才開始。'],['現在不需要','沒關係','回「不用了」就好','我不會再寄信，也會把這個提案頁下架。']]}]}];
+let g=0,s=0,k=0;
+const go=()=>{const m=location.hash.match(/^#p(\d)-(\d)$/);g=m&&S[m[1]-1]?m[1]-1:0;s=m&&S[g].p[m[2]-1]?m[2]-1:0;k=0;draw()};
+$('#toc').innerHTML='<i id="moon"></i>'+S.map((x,i)=>`<div class="c"><strong>${x.t}</strong>${x.p.map((y,j)=>`<button data-h="p${i+1}-${j+1}">${y.t}</button>`).join('')}</div>`).join('');
+$('#toc').onclick=e=>{const b=e.target.closest('button');if(b)location.hash=b.dataset.h};
+const moon=()=>{const c=document.querySelectorAll('.c')[g];$('#moon').style.transform=`translateX(${c.offsetLeft}px)`};
+const draw=()=>{const p=S[g].p[s],x=p.i[k],v=$('#v');document.querySelectorAll('.c').forEach((c,i)=>c.classList.toggle('on',i===g));document.querySelectorAll('#toc button').forEach(b=>b.dataset.h===`p${g+1}-${s+1}`?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+v.innerHTML=`<section class="a"><h1>${p.h}</h1><p>${p.l}</p><div class="li">${p.i.map((y,i)=>`<button data-k="${i}" aria-pressed="${i===k}">${y[0]}</button>`).join('')}</div></section><section class="b" aria-live="polite">${p.vid?`<video src="need.mp4#t=${x[1]}" controls playsinline muted preload="metadata"></video></section>`:`<div class="n">${x[1]}</div><h2>${x[2]}</h2><p>${x[3]}</p>${x[4]?'<a href="index.html">打開試試看</a>':''}</section>`}`;const vd=$('video');if(vd)vd.onloadedmetadata=()=>{vd.currentTime=x[1];vd.play().catch(()=>{})};moon()};
+$('#v').onclick=e=>{const b=e.target.closest('[data-k]');if(b){k=+b.dataset.k;draw();document.querySelector(`[data-k="${k}"]`).focus()}};
+addEventListener('hashchange',go);addEventListener('resize',moon);
+addEventListener('keydown',e=>{const f=S.flatMap((x,i)=>x.p.map((_,j)=>`p${i+1}-${j+1}`)),i=f.indexOf(`p${g+1}-${s+1}`)+(e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0);if(/Arrow(L|R)/.test(e.key)&&f[i])location.hash=f[i]});
+document.querySelectorAll('details').forEach(d=>d.ontoggle=()=>d.open&&document.querySelectorAll('details').forEach(o=>o!==d&&(o.open=false)));
+go();document.fonts&&document.fonts.ready.then(moon);
+}</script></body></html>
